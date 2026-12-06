@@ -1,0 +1,6 @@
+{
+  "name": "impostor",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public" },
+  "routes": [{ "pattern": "impostor.sawara.dev", "custom_domain": true }]
+}

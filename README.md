@@ -3,6 +3,8 @@
 We propose a method for 360° rendering from a single image, leveraging the consistency of video generation models.
 By combining generated videos with a WebUI, we provide an experience where users can manipulate objects like 3D models at a low cost.
 
+Demo: https://impostor.sawara.dev/ (recorded video; the live demo has ended)
+
 ## Inference Demo
 
 ```sh
@@ -35,4 +37,12 @@ make train
 ```sh
 uv run --extra gpu --env-file $(git rev-parse --show-toplevel)/.env setup_modal.py
 uv run --extra gpu --env-file $(git rev-parse --show-toplevel)/.env modal deploy -m modal_app
+```
+
+## Demo page
+
+The static page in `site/` is served at https://impostor.sawara.dev/ by a Cloudflare Worker.
+
+```sh
+cd site && npx wrangler deploy
 ```
